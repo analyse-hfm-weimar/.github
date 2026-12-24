@@ -56,12 +56,13 @@ for status definitions and editorial conventions.
 ## Raw-OMR staging volumes (*DdT* I, Vols. 2–6)
 
 These repositories currently hold **unproofread page-level BSB / musiconn.scoresearch
-OMR data** prior to work-level assembly and editorial proofreading:
+OMR data** prior to work-level assembly and editorial proofreading *(staged under
+`egorpol/` until editorial assembly is complete)*:
 
-- [`analyse-hfm-weimar/DdT_1_vol_2`](https://github.com/analyse-hfm-weimar/DdT_1_vol_2) — Hans Leo Hassler, *Cantiones sacrae* (`bsb00023111`)
-- [`analyse-hfm-weimar/DdT_1_vol_3`](https://github.com/analyse-hfm-weimar/DdT_1_vol_3) — Franz Tunder, *Gesangswerke* (`bsb00023112`)
-- [`analyse-hfm-weimar/DdT_1_vol_4`](https://github.com/analyse-hfm-weimar/DdT_1_vol_4) — Johann Kuhnau, *Klavierwerke* (`bsb00023113`)
-- [`analyse-hfm-weimar/DdT_1_vol_5`](https://github.com/analyse-hfm-weimar/DdT_1_vol_5) — Johann Rudolph Ahle, *Ausgewählte Gesangswerke* (`bsb00023114`)
+- [`egorpol/DdT_1_vol_2`](https://github.com/egorpol/DdT_1_vol_2) — Hans Leo Hassler, *Cantiones sacrae* (`bsb00023111`)
+- [`egorpol/DdT_1_vol_3`](https://github.com/egorpol/DdT_1_vol_3) — Franz Tunder, *Gesangswerke* (`bsb00023112`)
+- [`egorpol/DdT_1_vol_4`](https://github.com/egorpol/DdT_1_vol_4) — Johann Kuhnau, *Klavierwerke* (`bsb00023113`)
+- [`egorpol/DdT_1_vol_5`](https://github.com/egorpol/DdT_1_vol_5) — Johann Rudolph Ahle, *Ausgewählte Gesangswerke* (`bsb00023114`)
 - [`egorpol/DdT_1_vol_6`](https://github.com/egorpol/DdT_1_vol_6) — Matthias Weckmann & Christoph Bernhard, *Solokantaten und Chorwerke mit Instrumentalbegleitung* (`bsb00023115`)
 
 ## Planned *Denkmäler deutscher Tonkunst* (1. Folge) editions
@@ -89,8 +90,8 @@ Agreed pool of 12 single/double volumes for upcoming scholarly MEI editions (no 
   [Live course site](https://egorpol.github.io/camat_lectures/) ·
   [`egorpol/camat_lectures`](https://github.com/egorpol/camat_lectures)
   (4 sessions with browser demos and Jupyter notebooks).
-- **Upcoming seminar:** *Computergestützte Mustersuche in Notentexten:
-  Einführung in Methoden des Machine Learning mit CAMAT*.
+- **SS 2027 (upcoming seminar) — *Computergestützte Mustersuche in Notentexten:
+  Einführung in Methoden des Machine Learning mit CAMAT*.**
 
 ## Project, team & funding
 
